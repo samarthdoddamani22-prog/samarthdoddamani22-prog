@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Samarth Doddamani
 
-<!--
-**samarthdoddamani22-prog/samarthdoddamani22-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA student passionate about programming, technology and software development.
+
+### 🚀 Currently Learning
+- Python
+- Java
+- C++
+- HTML & CSS
+- MySQL
+- Flask
+
+### 🛠️ My Projects
+- SilentClass – Anonymous Classroom Feedback System
+- Fee Ledger – Fee Management System
+- AI Xerox Shop – Smart Xerox Shop Management System
+
+### 🎯 My Goals
+- Become a Professional Software Developer.
+- Build real-world applications.
+- Improve my programming and problem-solving skills.
+
+### 🎬 Other Interests
+Video Editing | Cinematography
+
+### 📫 Connect With Me
+- LinkedIn: Add your LinkedIn URL here
+
+⭐ Learning Every Day | Building Every Day
