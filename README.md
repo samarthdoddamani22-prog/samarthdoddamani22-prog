@@ -16,7 +16,6 @@ I'm a BCA student passionate about programming, technology and software developm
 
 ### 🛠️ My Projects
 - SilentClass – Anonymous Classroom Feedback System
-- Fee Ledger – Fee Management System
 - AI Xerox Shop – Smart Xerox Shop Management System
 
 ### 🎯 My Goals
