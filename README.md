@@ -27,6 +27,6 @@ I'm a BCA student passionate about programming, technology and software developm
 Video Editing | Cinematography
 
 ### 📫 Connect With Me
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn: www.linkedin.com/in/samarth-doddamani-3b9354343
 
 ⭐ Learning Every Day | Building Every Day
