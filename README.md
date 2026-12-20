@@ -15,7 +15,7 @@ I'm a BCA student passionate about programming, technology and software developm
 - Flask
 
 ### 🛠️ My Projects
-- SilentClass – Anonymous Classroom Feedback System
+- AI Evaluation Guardrails Complete
 - AI Xerox Shop – Smart Xerox Shop Management System
 
 ### 🎯 My Goals
